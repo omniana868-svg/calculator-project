@@ -1,0 +1,14 @@
+/Users/omniamrh/learn c#/bin/Debug/net9.0/learn c#
+/Users/omniamrh/learn c#/bin/Debug/net9.0/learn c#.deps.json
+/Users/omniamrh/learn c#/bin/Debug/net9.0/learn c#.runtimeconfig.json
+/Users/omniamrh/learn c#/bin/Debug/net9.0/learn c#.dll
+/Users/omniamrh/learn c#/bin/Debug/net9.0/learn c#.pdb
+/Users/omniamrh/learn c#/obj/Debug/net9.0/learn c#.GeneratedMSBuildEditorConfig.editorconfig
+/Users/omniamrh/learn c#/obj/Debug/net9.0/learn c#.AssemblyInfoInputs.cache
+/Users/omniamrh/learn c#/obj/Debug/net9.0/learn c#.AssemblyInfo.cs
+/Users/omniamrh/learn c#/obj/Debug/net9.0/learn c#.csproj.CoreCompileInputs.cache
+/Users/omniamrh/learn c#/obj/Debug/net9.0/learn c#.dll
+/Users/omniamrh/learn c#/obj/Debug/net9.0/refint/learn c#.dll
+/Users/omniamrh/learn c#/obj/Debug/net9.0/learn c#.pdb
+/Users/omniamrh/learn c#/obj/Debug/net9.0/learn c#.genruntimeconfig.cache
+/Users/omniamrh/learn c#/obj/Debug/net9.0/ref/learn c#.dll
